@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/src/output.css">
+    <link rel="stylesheet" href="/src/input.css">
+</head>
+
+<body>
+    <div class="flex  flex-col h-screen w-full justify-center items-center">
+        <h1 class="text-3xl text-[#808080] mb-14">Tabs</h1>
+        <div class="shadow-[0px_11px_44px_-10px_rgba(0,0,0,0.25)] p-6 bg-white rounded-[20px]">
+            <div class=" relative  flex gap-6 mb-4 cursor-pointer font-semibold">
+                <h1 class="tab-btn active-tab text-[#808080]" data-tab="1">Tab-1</h1>
+                <h1 class="tab-btn text-[#808080]" data-tab="2">Tab-2</h1>
+                <h1 class="tab-btn text-[#808080]" data-tab="3">Tab-3</h1>
+                <div class="absolute mt-5.5">
+                    <svg width="470" height="14" viewBox="0 0 490 1" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <line opacity="0.5" y1="0.5" x2="490" y2="0.5" stroke="black" />
+                    </svg>
+                </div>
+            </div>
+            <div class="tab-content text-[#808080]" id="tab-1">
+                <a>
+                    <p>Massa, at est sit laoreet. Pellentesque sed habitasse nulla leo <br>
+                        arcu quam. Tincidunt magnis dis odio at. Viverra a, id amet <br>
+                        massa metus eros. Sed donec scelerisque id neque, mauris id <br>
+                        ultricies auctor dui. Auctor maecenas scelerisque eu orci viverra <br>
+                        volutpat. In dui justo, metus dolor. Mauris nibh at diam ipsum <br>
+                        sollicitudin lacus. Orci, egestas porta nulla sed. Arcu mauris id <br>
+                        bibendum habitant hendrerit semper vel.</p>
+                    <p class="mt-2">
+                        Massa, at est sit laoreet. Pellentesque sed habitasse nulla leo <br>
+                        arcu quam. Tincidunt magnis dis odio at. Viverra a, id amet <br>
+                        massa metus eros. Sed donec scelerisque id neque, mauris id <br>
+                        ultricies auctor dui. Auctor maecenas scelerisque eu orci viverra <br>
+                        volutpat. In dui justo, metus dolor. Mauris nibh at diam ipsum <br>
+                        sollicitudin lacus. Orci, egestas porta nulla sed. Arcu mauris id <br>
+                        bibendum habitant hendrerit semper vel.
+                    </p>
+                </a>
+            </div>
+            <div class="tab-content hidden text-[#808080]" id="tab-2">
+                <a>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. <br> Eveniet <br>
+                        iste natus dolorem vero sequi <br>
+                        tenetur quia ipsa reiciendis a? Repellat magni rem itaque <br> iusto <br>
+                        deleniti officia aperiam, <br>
+                        accusantium aliquam laborum blanditiis magnam quas ipsam, <br>
+                        nihil. Incidunt mollitia optio, <br>
+                        libero, laudantium sequi quam, ipsum est similique accusamus <br>
+                        perspiciatis doloremque dolores <br>
+                        omnis! Cum quae veniam velit ipsam obcaecati vero impedit,n <br> vitae ad <br>
+                        nisi fugiat modi cupiditate <br>
+                        magnam assumenda asperiores sunt fuga? Nesciunt perspiciatis <br>
+
+                    </p>
+                </a>
+            </div>
+            <div class="tab-content hidden text-[#808080]" id="tab-3">
+                <a>
+                    <p>Massa, at est sit laoreet. Pellentesque sed habitasse nulla leo <br>
+                        arcu quam. Tincidunt magnis dis odio at. Viverra a, id amet <br>
+                        massa metus eros. Sed donec scelerisque id neque, mauris id <br>
+                        ultricies auctor dui. Auctor maecenas scelerisque eu orci viverra <br>
+                        volutpat. In dui justo, metus dolor. Mauris nibh at diam ipsum <br>
+                        sollicitudin lacus. Orci, egestas porta nulla sed. Arcu mauris id <br>
+                        bibendum habitant hendrerit semper vel.</p>
+                    <p class="mt-2">
+                        Massa, at est sit laoreet. Pellentesque sed habitasse nulla leo <br>
+                        arcu quam. Tincidunt magnis dis odio at. Viverra a, id amet <br>
+                        massa metus eros. Sed donec scelerisque id neque, mauris id <br>
+                        ultricies auctor dui. Auctor maecenas scelerisque eu orci viverra <br>
+                        volutpat. In dui justo, metus dolor. Mauris nibh at diam ipsum <br>
+                        sollicitudin lacus. Orci, egestas porta nulla sed. Arcu mauris id <br>
+                        bibendum habitant hendrerit semper vel.
+                    </p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
